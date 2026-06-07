@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Ming Wei Jie - Portfolio</title>
+    <script>
+        (function () {
+            var theme = localStorage.getItem('theme');
+            if (theme === 'light' || theme === 'dark') {
+                document.documentElement.setAttribute('data-theme', theme);
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Kevin Ming Wei Jie</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+                <i class="fas fa-sun theme-icon theme-icon-light" aria-hidden="true"></i>
+                <i class="fas fa-moon theme-icon theme-icon-dark" aria-hidden="true"></i>
+            </button>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Hello, I'm</span>
+                    <span class="title-line highlight">Kevin Ming Wei Jie</span>
+                    <span class="title-line">Full Stack Engineer</span>
+                </h1>
+                <p class="hero-description">
+                    Full-stack developer specializing in backend systems, data processing, and machine learning workflows. Proficient in Python, JavaScript, React, Node.js, and cloud technologies. Based in Singapore.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-elements">
+                    <div class="floating-card card-1" title="Python">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="floating-card card-2" title="JavaScript">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <div class="floating-card card-3" title="React">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <div class="floating-card card-4" title="Vue">
+                        <i class="fab fa-vuejs"></i>
+                    </div>
+                    <div class="floating-card card-5" title="Node.js">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <div class="floating-card card-6" title="TypeScript">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <div class="floating-card card-7" title="Angular">
+                        <i class="fab fa-angular"></i>
+                    </div>
+                    <div class="floating-card card-8" title="PyTorch">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Strong AI and Full Stack engineer with expertise in backend architecture, artificial intelligence systems, and modern web development. 
+                        Experienced in building scalable applications with advanced machine learning workflows and production-grade AI systems. Skilled in designing robust APIs, 
+                        managing complex databases, and implementing intelligent analytics pipelines.
+                    </p>
+                    <p>
+                        Proficient in Python, JavaScript, TypeScript, React, Node.js, FastAPI, PostgreSQL, MongoDB, and cloud deployment. 
+                        Strong background in artificial intelligence, machine learning workflows, and intelligent system design. Committed to writing clean, 
+                        maintainable code and building robust, AI-enhanced systems.
+                    </p>
+                    <p class="about-education">
+                        <i class="fas fa-graduation-cap"></i>
+                        Bachelor's degree — National University of Singapore (NUS), School of Computer Science, 2019 – 2023
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">7+</div>
+                        <div class="stat-label">Years Professional Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">AI Engineer</div>
+                        <div class="stat-label">Data Analytics</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">Full Stack</div>
+                        <div class="stat-label">Backend Focused</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="experience-list">
+                <article class="experience-item">
+                    <div class="experience-header">
+                        <h3 class="experience-role">Backend Engineer and Data Scientist</h3>
+                        <p class="experience-meta">
+                            <span class="experience-company">fileAI</span>
+                            <span class="experience-date">Sep 2025 – Apr 2026</span>
+                        </p>
+                    </div>
+                    <ul>
+                        <li>Designed and developed backend systems using Python and modern frameworks for data-intensive applications.</li>
+                        <li>Built data processing pipelines and analytics workflows to handle large-scale datasets.</li>
+                        <li>Implemented machine learning workflows and data science solutions for business intelligence.</li>
+                        <li>Collaborated with cross-functional teams to deliver production-grade AI-powered features.</li>
+                    </ul>
+                </article>
+                <article class="experience-item">
+                    <div class="experience-header">
+                        <h3 class="experience-role">Full-Stack Engineer</h3>
+                        <p class="experience-meta">
+                            <span class="experience-company">Volopay</span>
+                            <span class="experience-date">Jan 2024 – Aug 2025</span>
+                        </p>
+                    </div>
+                    <ul>
+                        <li>Developed full-stack features using JavaScript, React, Node.js, and Express.js for web applications.</li>
+                        <li>Built and maintained REST APIs with proper error handling and database integration.</li>
+                        <li>Worked with relational and NoSQL databases (PostgreSQL, MongoDB) for data management.</li>
+                        <li>Participated in code reviews and contributed to improving development practices and system architecture.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-play"></i>
+                            <span>Go</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-gear"></i>
+                            <span>Rust</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend & UI</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-vuejs"></i>
+                            <span>Vue</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-angular"></i>
+                            <span>Angular</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-palette"></i>
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Backend & Databases</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-server"></i>
+                            <span>Express.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-bolt"></i>
+                            <span>FastAPI</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Artificial Intelligence</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-fire"></i>
+                            <span>PyTorch</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-link"></i>
+                            <span>Langchain</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Machine Learning</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-stream"></i>
+                            <span>Analytics Pipelines</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cubes"></i>
+                            <span>Kubernetes</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-linux"></i>
+                            <span>Linux</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cog"></i>
+                            <span>CI/CD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="public/nxtide.png" alt="NXTide project cover image" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://nxtide.com/" class="project-link" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">NXTide</h3>
+                        <p class="project-description">
+                            Full-stack web application with modern frontend architecture and scalable backend services. 
+                            Demonstrates proficiency in JavaScript, React, and responsive design principles.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="public/fileAI.png" alt="fileAI project cover image" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://www.file.ai/" class="project-link" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">fileAI</h3>
+                        <p class="project-description">
+                            Backend system with data processing and machine learning workflows. 
+                            Showcases expertise in data pipelines, analytics, and AI integration for file management systems.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Data Processing</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">Analytics</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="public/wedler.png" alt="Wedler Platform project cover image" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://www.wedler.com/" class="project-link" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Wedler Platform</h3>
+                        <p class="project-description">
+                            Full-stack platform with comprehensive backend architecture, database design, and REST APIs. 
+                            Demonstrates knowledge of modern web development practices and scalable system design.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Full-Stack</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">Database Design</span>
+                            <span class="tech-tag">Express.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>
+                        I'm always interested in new opportunities and exciting projects. 
+                        Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>9B Zehnder Rd, Singapore 117693</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>goldalee008@gmail.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/km0930" target="_blank">github.com/km0930</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Kevin Ming Wei Jie. All rights reserved.</p>
+                <p>Full Stack Engineer — JavaScript & Python stacks.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
